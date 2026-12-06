@@ -44,8 +44,8 @@
     "bugs": "https://github.com/TryGhost/Starter/issues",
     "contributors": "https://github.com/TryGhost/Starter/graphs/contributors",
     "devDependencies": {
-        "@babel/core": "8.1.4",
-        "@babel/preset-env": "8.1.4",
+        "@babel/core": "8.1.5",
+        "@babel/preset-env": "8.1.5",
         "@rollup/plugin-babel": "7.2.0",
         "@rollup/plugin-commonjs": "29.0.3",
         "@rollup/plugin-node-resolve": "16.0.3",
