@@ -49,7 +49,7 @@
         "@rollup/plugin-babel": "7.2.0",
         "@rollup/plugin-commonjs": "29.1.0",
         "@rollup/plugin-node-resolve": "16.0.3",
-        "@rollup/plugin-terser": "1.0.2",
+        "@rollup/plugin-terser": "1.1.0",
         "bestzip": "4.0.5",
         "gscan": "6.7.0",
         "postcss": "8.5.34",
