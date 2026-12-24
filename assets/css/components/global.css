@@ -17,7 +17,7 @@ body {
     margin: 0;
     padding: 0;
     color: #464646;
-    font-family: var(--font-sans-serif);
+    font-family: var(--gh-font-body, var(--font-sans-serif));
     font-size: 1.5rem;
     line-height: 1.6em;
     font-weight: 400;
@@ -142,6 +142,7 @@ h4,
 h5,
 h6 {
     margin: 0;
+    font-family: var(--gh-font-heading, var(--font-sans-serif));
     line-height: 1.15em;
     font-weight: 700;
 }
