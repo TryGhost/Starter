@@ -6,6 +6,6 @@ allowBuilds:
 overrides:
   "minimatch@>=7 <11.0.1": 11.0.12
   # bestzip still requests glob 13, which cannot safely cancel traversal.
-  "bestzip>glob": 14.0.6
+  "bestzip>glob": 15.0.10
   # SVGO 2 uses css-select 4, which still requests the vulnerable css-what 6.
   "css-select@4>css-what": 8.1.0
